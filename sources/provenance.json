@@ -1,0 +1,52 @@
+{
+  "checked": "2026-12-03",
+  "sources": [
+    {
+      "language": "el_GR",
+      "source_rpm": "hunspell-el-0.9-20.fc44.src.rpm",
+      "source_rpm_url": "https://kojipkgs.fedoraproject.org/packages/hunspell-el/0.9/20.fc44/src/hunspell-el-0.9-20.fc44.src.rpm",
+      "source_rpm_sha256": "0f282ca0d4786a44e91082257e0e210453361b18088df1f6a943e6e7b1a5ca95",
+      "upstream_archive": "el_GR-0.9.zip",
+      "upstream_archive_sha256": "638984ed883a313ee1633bfe87ba6260b4c7771f22c1a0113d3d49138be8eead",
+      "encoding": "ISO-8859-7",
+      "spec_sha256": "dcfcadcd41dbb9d0f7d7dddbbf00fca0515a786354e495bf92bf5e36d79a9734",
+      "patch_sha256": {},
+      "installed_sha256": {
+        "aff": "868dfe13ad7d34251915a745e44d38542831463d56e60732ba3a5bc1dcca582a",
+        "dic": "e5b9b9c2cf05bbc59e03fe302b462dae85968f822f4fc219a8ed2879d6943720"
+      },
+      "converted_sha256": {
+        "aff": "3f3188c71b9d1f640c9e680bc890b22249b83b640ec46f305b6a2257974bfa3f",
+        "dic": "f08daefb302600beb1b345e4fd77f4ecf6617aa080a72efe6ae7eec0ad5b2ac7"
+      },
+      "verification": "Reconstructed SRPM archive plus Fedora patches exactly match installed originals; UTF-8 conversion and SET replacement exactly match local inputs."
+    },
+    {
+      "language": "en_GB",
+      "source_rpm": "hunspell-en-0.20260225-2.fc44.src.rpm",
+      "source_rpm_url": "https://kojipkgs.fedoraproject.org/packages/hunspell-en/0.20260225/2.fc44/src/hunspell-en-0.20260225-2.fc44.src.rpm",
+      "source_rpm_sha256": "b9b7f47af2d38a01ec29b803ef899cb9226e51f08150927b01137a94f18ab60d",
+      "upstream_archive": "en_GB.zip",
+      "upstream_archive_sha256": "5869d8bd80eb2eb328ebe36b356348de4ae2acb1db6df39d1717d33f89f63728",
+      "encoding": "ISO-8859-1",
+      "spec_sha256": "f34fe4fabbb653c88e9b822a65e588df834a07e29b91549ad826c0e6e1f8c8ac",
+      "patch_sha256": {
+        "hunspell-en-calender.patch": "14ef122579da933bbfae3b862aa57ec21824daa4c702570509cd62566e02b29f",
+        "hunspell-en-allow-non-typographical.marks.patch": "00f7b230a80ac27cf560f1988dee10bcf5b5321d06f543979fa762a8a0160336",
+        "en_IE.supplemental.patch": "0d167aacd732ccb1275b43461fe71ac95145897a5e88b6a40ed22fec9a227847",
+        "en_GB.two_initial_caps.patch": "821b2d1cf035a02c6d3ba3646ca3dc783ac926718b15263e2d3518acb0fd9e33",
+        "en_GB.etc.patch": "c276172dd4c46bf821e79595e8224033006c5333612dacebe95fbcceead5336d",
+        "en_GB-singleletters.patch": "16c659769852840a2389cedc6e1b52e50a472ee05015cdbfdf5f6abe9b4aa9d5"
+      },
+      "installed_sha256": {
+        "aff": "5099f5e597c6c5e1d48972bef0d71e751ddcb709c408cc2d2e9fe067cd613007",
+        "dic": "628561db9814195cc732565fbc50754ae71d782e523c05e3c7ba90802407adcb"
+      },
+      "converted_sha256": {
+        "aff": "4413e5d1cfccbb3348d09e10f1d080fdf4b1e3be0cd1923607c5b18bfe26f24f",
+        "dic": "6ef61ef4fb4b751b663308dc578ca54f93188876635ed8e33416769f8fa5821d"
+      },
+      "verification": "Reconstructed SRPM archive plus Fedora patches exactly match installed originals; UTF-8 conversion and SET replacement exactly match local inputs."
+    }
+  ]
+}

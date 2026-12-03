@@ -1,0 +1,28 @@
+Greek-English Bilingual Hunspell Dictionary
+
+Derived from the Greek el_GR 0.9 and British English R 1.18 dictionaries,
+as patched and packaged by Fedora. Exact versions and hashes are recorded in
+sources/provenance.json. Original notices are in notices/README_el_GR.txt,
+notices/README_en_GB.txt and the source AFF files.
+
+Greek contributors credited by those files include Evripidis Papakostas,
+Panayotis Vryonis, Steve Stavropoulos, Nick Demou, Γιώργος Γέγος, Voula Sanida,
+Μήταλας Γιάννης, Σερασκέρης Νίκος, and other vocabulary contributors.
+British English credits include Kevin Atkinson, David Bartlett, Brian Kelk,
+Andrew Brown, and other contributors. These are attributions copied from the
+source evidence, not a claim to have identified every copyright holder.
+
+Changes dated 2026-12-03: sources converted from ISO-8859-7 and ISO-8859-1
+to UTF-8; vocabulary merged and exact duplicates removed; TRY, WORDCHARS,
+REP and MAP merged; English affixes retained; unused Greek affixes omitted;
+LibreOffice packaging and regression tests added. Original dictionary data
+and contributor notices remain subject to their upstream grants.
+
+The merged el_en.aff and el_en.dic are distributed under LGPL-2.1-or-later.
+See LICENSE, licenses/LGPL-2.1.txt and licenses/GPL-2.0.txt. No warranty is
+provided, including for spelling accuracy or suitability for any purpose.
+
+The OXT includes editable source dictionaries and build scripts under sources/.
+Its dictionary licence sidecar applies to dictionaries/el_en.dic without
+inserting non-dictionary text into that file. See docs/licensing.md for the
+source chain and the distinct pending licence choice for original code/docs.
