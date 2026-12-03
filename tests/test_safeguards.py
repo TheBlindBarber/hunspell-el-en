@@ -5,7 +5,7 @@ import unittest
 from unittest.mock import patch
 
 from artifacts import publish
-from test_regression import ROOT, run_script
+from test_regression import ROOT, copy_support_files, run_script
 
 
 class SafeguardTests(unittest.TestCase):
@@ -13,6 +13,7 @@ class SafeguardTests(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.folder = Path(temp.name)
+        copy_support_files(self.folder)
         for source in ROOT.glob('*.py'):
             shutil.copy2(source, self.folder)
         self.write('el_GR.aff', 'SET UTF-8\nTRY αβ\nREP 1\nREP αα α\nMAP 1\nMAP άα\n')
@@ -104,6 +105,14 @@ class SafeguardTests(unittest.TestCase):
 
     def test_packaging_invalid_affix_preserves_oxt(self):
         self.rejected('output/el_en.aff', 'SET UTF-8\nTRY abc\nFLAG num\n', 'unsupported directive', 'package.py')
+
+    def test_missing_licence_material_preserves_oxt(self):
+        before = self.artifacts()
+        (self.folder / 'licenses/LGPL-2.1.txt').unlink()
+        result = run_script(self.folder, 'package.py')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('LGPL-2.1.txt', result.stderr)
+        self.assertEqual(self.artifacts(), before)
 
     def test_failed_second_replacement_restores_first(self):
         output = self.folder / 'output'

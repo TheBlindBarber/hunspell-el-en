@@ -13,7 +13,7 @@ DESCRIPTION = '''<?xml version="1.0" encoding="UTF-8"?>
 <description xmlns="http://openoffice.org/extensions/description/2006"
     xmlns:xlink="http://www.w3.org/1999/xlink">
     <identifier value="org.hunspell.bilingual.el-en"/>
-    <version value="1.0.1"/>
+    <version value="1.0.2"/>
     <display-name>
         <name lang="en">Greek-English Bilingual Dictionary</name>
     </display-name>
@@ -67,7 +67,21 @@ payload = {
     'dictionaries.xcu': CONFIG.encode('utf-8'),
     'dictionaries/el_en.aff': aff,
     'dictionaries/el_en.dic': dic,
+    'dictionaries/el_en.dic.license': (OUTPUT / 'el_en.dic.license').read_bytes(),
 }
+source_files = ['build.py', 'package.py', 'validation.py', 'artifacts.py',
+                'README.md', 'CHANGELOG.md', 'baseline.json', 'LICENSE', 'NOTICE',
+                'licenses/LGPL-2.1.txt', 'licenses/GPL-2.0.txt',
+                'notices/README_el_GR.txt', 'notices/README_en_GB.txt', 'docs/licensing.md',
+                'sources/provenance.json', 'el_GR.aff', 'el_GR.dic', 'en_GB.aff', 'en_GB.dic']
+for directory in ('docs', 'tests'):
+    source_files.extend(str(path.relative_to(BASE)) for path in sorted((BASE / directory).glob('*'))
+                        if path.is_file() and path.suffix in ('.txt', '.md', '.py'))
+for name in sorted(set(source_files)):
+    data = (BASE / name).read_bytes()
+    payload[f'sources/{name}'] = data
+    if name in ('LICENSE', 'NOTICE') or name.startswith(('licenses/', 'notices/')):
+        payload[name] = data
 buffer = BytesIO()
 with ZipFile(buffer, 'w', ZIP_DEFLATED) as z:
     for name, data in payload.items():

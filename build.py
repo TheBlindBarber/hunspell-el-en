@@ -111,10 +111,16 @@ affix_rules = [
 aff = [
     "# Greek-English bilingual Hunspell dictionary",
     "# Generated from el_GR and en_GB",
+    "# SPDX-License-Identifier: LGPL-2.1-or-later",
+    "# Modified 2026-12-03: bilingual merge and UTF-8 conversion; see NOTICE.",
+    "# Both el_en.aff and el_en.dic are covered; see el_en.dic.license.",
     "",
-    "SET UTF-8",
-    f"TRY {try_chars}",
 ]
+for language in ('el_GR', 'en_GB'):
+    aff.append(f'# Original comments from {language}.aff:')
+    aff.extend(line for line in (BASE / f'{language}.aff').read_text(encoding='utf-8').splitlines()
+               if line.lstrip().startswith('#'))
+aff.extend(['', 'SET UTF-8', f'TRY {try_chars}'])
 
 if word_chars:
     aff.append(f"WORDCHARS {word_chars}")
@@ -133,6 +139,7 @@ aff_path = OUTPUT / "el_en.aff"
 publish(OUTPUT, {
     'el_en.aff': ("\n".join(aff) + "\n").encode('utf-8'),
     'el_en.dic': (f"{len(entries)}\n" + "\n".join(entries) + "\n").encode('utf-8'),
+    'el_en.dic.license': (BASE / 'NOTICE').read_bytes(),
 })
 
 print()

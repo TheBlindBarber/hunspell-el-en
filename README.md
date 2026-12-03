@@ -27,10 +27,12 @@ deliberately fails if a source update changes the generated dictionary; review
 such an update before changing the baseline.
 
 The build produces `output/el_en.aff` and `output/el_en.dic`. Packaging produces
-`output/GreekEnglish.oxt`, retaining the working 1.0.1 identifier, configuration
+`output/GreekEnglish.oxt`, retaining the working prototype's identifier, configuration
 and locale registration (`el`, `el-GR`, `en-GB`). Repeated builds with identical
 inputs and the same Python/zlib environment produce identical bytes, including
-the OXT ZIP metadata. A rebuild does not install or update the extension.
+the OXT ZIP metadata. Version 1.0.2 preserves source notices and includes
+licences, editable source inputs and build scripts in the OXT. A rebuild does
+not install or update the extension.
 
 ## Supported sources and failure handling
 
@@ -71,12 +73,14 @@ separate prototype backup; avoid overwriting them when restoring files.
 ## Validation and release limits
 
 Automated tests cover the original mixed sentences, errors, first suggestions,
-morphology, dictionary byte identity, extension contents/registration,
+morphology, dictionary entry/affix-directive identity, extension contents/registration,
 repeatability and failure handling. They do not establish complete equivalence
 to the source dictionaries. Writer/Calc integration and Windows/macOS have not
 been validated by this work.
 
-Licensing and attribution review is pending. No licence is assigned to the
-merged data here, and dictionary data and OXT files must not be published until
-their redistribution requirements are resolved. Nothing is pushed or published
-by the build scripts.
+The exact Fedora sources and a common LGPL distribution route are documented
+in [docs/licensing.md](docs/licensing.md). Original notices, full licence texts
+and corresponding source are included in the candidate OXT. Public release
+still requires the owner's licence choice for original code/docs, completion
+of the stated validation checks, and explicit publication approval. Nothing
+is pushed or published by the build scripts.

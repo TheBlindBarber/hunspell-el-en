@@ -1,0 +1,3 @@
+# Preserve upstream notice/license text verbatim, including its whitespace.
+notices/*.txt -whitespace
+licenses/*.txt -whitespace

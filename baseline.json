@@ -17,5 +17,6 @@
     "hunspell-en-GB-0.20260225-2.fc44.noarch",
     "libreoffice-core-26.2.7.3-1.fc44.x86_64"
   ],
-  "python": "Python 3.14.10"
+  "python": "Python 3.14.10",
+  "aff_directives_sha256": "e77b947c0df6742113630a7b846c59ba1384bec1a75f8346c1b318946abce431"
 }

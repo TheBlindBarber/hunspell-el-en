@@ -14,3 +14,4 @@ logs/
 *backup*
 build/
 dist/
+candidate/
