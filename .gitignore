@@ -1,0 +1,16 @@
+*.aff
+*.dic
+output/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*credentials*
+*.pem
+*.key
+data/
+logs/
+*.log
+*backup*
+build/
+dist/

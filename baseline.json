@@ -1,0 +1,21 @@
+{
+  "backup": "/home/nikp/hunspell-bilingual-prototype-backup-20261203-161005",
+  "sha256": {
+    "el_GR.dic": "f08daefb302600beb1b345e4fd77f4ecf6617aa080a72efe6ae7eec0ad5b2ac7",
+    "el_GR.aff": "3f3188c71b9d1f640c9e680bc890b22249b83b640ec46f305b6a2257974bfa3f",
+    "en_GB.dic": "6ef61ef4fb4b751b663308dc578ca54f93188876635ed8e33416769f8fa5821d",
+    "en_GB.aff": "4413e5d1cfccbb3348d09e10f1d080fdf4b1e3be0cd1923607c5b18bfe26f24f",
+    "build.py": "66982400d95e0199ad8a1b66d6ebe0db9d2ffa830a70cb5bbc7540cd4c83e589",
+    "package.py": "16a69386efc43b7b40d22ff7e814bc22e28dde1dc6fdda6c777029b67ac5ce23",
+    "output/el_en.dic": "e06ce1a49ccd451c0204e6f1ce9be1e3a48852fe98b52c7146cae1e80eb95a5a",
+    "output/el_en.aff": "864a60c285767a0acf18dc68cc719128727bcf4ed0a4880f307496172610492a",
+    "output/GreekEnglish.oxt": "d4b5486cd0e847557931a538bb69fd837ff86fc941efd9a9509542c008b5ce91"
+  },
+  "packages": [
+    "hunspell-1.7.6-1.fc44.x86_64",
+    "hunspell-el-0.9-20.fc44.noarch",
+    "hunspell-en-GB-0.20260225-2.fc44.noarch",
+    "libreoffice-core-26.2.7.3-1.fc44.x86_64"
+  ],
+  "python": "Python 3.14.10"
+}
