@@ -8,6 +8,12 @@ This local prototype combines Greek and British English spelling and correction
 suggestions in one Hunspell dictionary for LibreOffice. It does not provide
 grammar checking, automatic language identification or bilingual hyphenation.
 
+The code repository is public at
+[TheBlindBarber/hunspell-el-en](https://github.com/TheBlindBarber/hunspell-el-en).
+Version 1.0.2 is a local release candidate; no downloadable GitHub release has
+been published yet. OXT instructions below apply once you have the candidate
+or a published release file.
+
 ## Build and test
 
 Python 3 and Hunspell are required; there are no Python package dependencies.

@@ -21,15 +21,17 @@
   licence statements and source-file notices applied.
 - Writer/Calc visual smoke check accepted based on the user's report that the
   opened samples seemed to work; direct agent UI inspection was not performed.
+- Public `TheBlindBarber/hunspell-el-en` code repository created with the user's
+  approval; prepared scripts, tests and documentation are published on `main`.
 
 ## Partial / pending
 
-- Publication approval: explicit permission needed to create the public
-  `TheBlindBarber/hunspell-el-en` repository and publish release v1.0.2 with the
-  reviewed OXT, SHA256SUMS and release notes. The local candidate is prepared.
+- Release publication approval: explicit permission needed to publish v1.0.2
+  with the reviewed OXT, SHA256SUMS and release notes. Repository creation and
+  code publication were approved separately. The local candidate is prepared.
 - Windows/macOS: untested. These are future validation targets, not a basis for
   claiming current compatibility. Broader corpus/suggestion equivalence is also
   outside the validation completed so far.
 
 The working installed extension and original output files remain untouched.
-The current candidate is local under `candidate/` and is not published.
+The current OXT candidate is local under `candidate/` and is not published.

@@ -2,12 +2,11 @@
 
 # Local release preparation
 
-Nothing has been pushed, uploaded or published. The proposed public project
-name is `TheBlindBarber/hunspell-el-en` (using the connected GitHub account),
-with title **Greek–English Bilingual Dictionary for
-LibreOffice** and tagline **Two languages. One dictionary.** No repository
-visibility or remote has been configured. A read-only lookup returned no
-existing repository at that name on 2026-12-03; creating it still needs approval.
+The user approved creation and code publication for the public repository
+[TheBlindBarber/hunspell-el-en](https://github.com/TheBlindBarber/hunspell-el-en)
+on 2026-12-03. The project title is **Greek–English Bilingual Dictionary for
+LibreOffice** and the tagline is **Two languages. One dictionary.** The default
+branch is `main`. No GitHub release or OXT attachment has been published.
 
 ## Prepared material
 
@@ -24,10 +23,10 @@ on 2026-12-03. The original code/docs licence was approved on the same date;
 upstream data notices stay intact. The candidate and checksums are generated
 locally. Broader platforms remain explicitly untested.
 
-The remaining gate is approval to create `TheBlindBarber/hunspell-el-en` as a
-public repository and publish release `v1.0.2` with `GreekEnglish.oxt`,
-`SHA256SUMS` and the reviewed release notes. Publication requires a separate
-explicit user instruction.
+The remaining gate is approval to publish release `v1.0.2` with
+`GreekEnglish.oxt`, `SHA256SUMS` and the reviewed release notes. This requires
+a separate explicit user instruction; repository approval alone does not
+publish these artifacts.
 
 The proposed release attachment is the OXT (with corresponding source already
 embedded), plus SHA256SUMS and release notes. The code repository can omit raw
