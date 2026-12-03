@@ -13,6 +13,12 @@ The existing UTF-8 `el_GR.aff`, `el_GR.dic`, `en_GB.aff` and `en_GB.dic` files
 must be alongside the scripts. These local inputs are excluded from Git.
 Source download and encoding conversion are not automated yet.
 
+For user installation and troubleshooting, see
+[installation.md](docs/installation.md). The [licensing review](docs/licensing.md)
+records exact Fedora source provenance. [validation.md](docs/validation.md)
+distinguishes automated evidence from remaining visual checks, and
+[release.md](docs/release.md) lists the publication gates.
+
 ```bash
 cd ~/hunspell-bilingual
 python3 -m unittest discover -s tests -v
@@ -25,6 +31,10 @@ output or touching the installed LibreOffice extension. They require the local
 source dictionaries recorded in `baseline.json`. The checksum regression test
 deliberately fails if a source update changes the generated dictionary; review
 such an update before changing the baseline.
+
+The optional `python3 scripts/check_libreoffice.py` exercises real LibreOffice
+through the already installed UNO bindings. It uses disposable profiles and
+the separate candidate; see validation.md for prerequisites and its limits.
 
 The build produces `output/el_en.aff` and `output/el_en.dic`. Packaging produces
 `output/GreekEnglish.oxt`, retaining the working prototype's identifier, configuration
@@ -75,8 +85,10 @@ separate prototype backup; avoid overwriting them when restoring files.
 Automated tests cover the original mixed sentences, errors, first suggestions,
 morphology, dictionary entry/affix-directive identity, extension contents/registration,
 repeatability and failure handling. They do not establish complete equivalence
-to the source dictionaries. Writer/Calc integration and Windows/macOS have not
-been validated by this work.
+to the source dictionaries. Headless LibreOffice checks passed for the spelling
+service, Writer/Calc document-language persistence, upgrade/restart and removal
+on Fedora 44. Visual underlines/right-click menus and Windows/macOS remain
+unverified. See the validation record for the precise scope.
 
 The exact Fedora sources and a common LGPL distribution route are documented
 in [docs/licensing.md](docs/licensing.md). Original notices, full licence texts

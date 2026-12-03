@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def copy_support_files(folder):
     for name in ('NOTICE', 'LICENSE', 'README.md', 'CHANGELOG.md', 'baseline.json'):
         shutil.copy2(ROOT / name, folder / name)
-    for name in ('licenses', 'notices', 'docs', 'sources', 'tests'):
+    for name in ('licenses', 'notices', 'docs', 'sources', 'tests', 'scripts'):
         shutil.copytree(ROOT / name, folder / name, ignore=shutil.ignore_patterns('__pycache__'))
 
 

@@ -74,7 +74,7 @@ source_files = ['build.py', 'package.py', 'validation.py', 'artifacts.py',
                 'licenses/LGPL-2.1.txt', 'licenses/GPL-2.0.txt',
                 'notices/README_el_GR.txt', 'notices/README_en_GB.txt', 'docs/licensing.md',
                 'sources/provenance.json', 'el_GR.aff', 'el_GR.dic', 'en_GB.aff', 'en_GB.dic']
-for directory in ('docs', 'tests'):
+for directory in ('docs', 'tests', 'scripts'):
     source_files.extend(str(path.relative_to(BASE)) for path in sorted((BASE / directory).glob('*'))
                         if path.is_file() and path.suffix in ('.txt', '.md', '.py'))
 for name in sorted(set(source_files)):
