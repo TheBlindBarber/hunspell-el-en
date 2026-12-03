@@ -34,7 +34,7 @@ developers also need Hunspell installed to run the spelling regression tests.
 For user installation and troubleshooting, see
 [installation.md](docs/installation.md). The [licensing review](docs/licensing.md)
 records exact Fedora source provenance. [validation.md](docs/validation.md)
-distinguishes automated evidence from remaining visual checks, and
+distinguishes automated evidence from user-reported visual acceptance, and
 [release.md](docs/release.md) lists the publication gates.
 
 ```bash
@@ -105,8 +105,10 @@ morphology, dictionary entry/affix-directive identity, extension contents/regist
 repeatability and failure handling. They do not establish complete equivalence
 to the source dictionaries. Headless LibreOffice checks passed for the spelling
 service, Writer/Calc document-language persistence, upgrade/restart and removal
-on Fedora 44. Visual underlines/right-click menus and Windows/macOS remain
-unverified. See the validation record for the precise scope.
+on Fedora 44. The user reported that the Writer/Calc visual samples seemed to
+work. This is a visual smoke check, not direct agent UI inspection or exhaustive
+menu validation. Windows/macOS remain unverified. See the validation record
+for the precise scope.
 
 The exact Fedora sources and a common LGPL distribution route are documented
 in [docs/licensing.md](docs/licensing.md). Original notices, full licence texts

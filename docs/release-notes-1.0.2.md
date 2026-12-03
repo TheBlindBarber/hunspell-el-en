@@ -2,7 +2,8 @@
 
 # Greek–English Bilingual Dictionary 1.0.2
 
-Local release candidate; not published. Visual acceptance remains pending.
+Local release candidate; not published. Writer/Calc visual smoke check accepted
+based on the user's report.
 
 Two languages. One dictionary. This native Hunspell dictionary checks Greek
 and British English together, including correction suggestions, while the
@@ -28,8 +29,9 @@ dictionary structure, XML/OXT integrity, notice/source preservation and failure
 handling. Headless checks on Fedora 44 / LibreOffice 26.2.7.3 passed Writer/Calc
 text and language persistence, a process restart, upgrade and removal.
 
-Visual underlines and right-click menus still need user acceptance. Windows
-and macOS remain untested. This is spelling support, not grammar checking,
+The user reported that the opened Writer/Calc samples seemed to work; this
+is a visual smoke check, not exhaustive menu validation. Windows and macOS
+remain untested. This is spelling support, not grammar checking,
 language detection or bilingual hyphenation. The tests do not establish full
 equivalence to the original dictionaries or all other installed extensions.
 

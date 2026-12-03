@@ -17,15 +17,17 @@ existing repository at that name on 2026-12-03; creating it still needs approval
 - Preserved prototype and local commits, with dictionary data excluded from Git.
 - LGPL-2.1-or-later selected for original code/docs, with source-file notices.
 
-## Decisions/checks required before publication
+## Release readiness
 
-1. Finish visual Writer/Calc acceptance in the isolated profile. Broader
-   platforms can remain explicitly untested; do not claim their compatibility.
-2. Verify the rebuilt candidate, its recorded SHA-256 checksum, and the final
-   release notes. The original code/docs licence was approved on 2026-12-03;
-   upstream data notices stay intact.
-3. Approve the exact repository owner/name/visibility and release artifacts.
-   Publication requires a separate explicit user instruction.
+The Writer/Calc visual smoke check was accepted based on the user's report
+on 2026-12-03. The original code/docs licence was approved on the same date;
+upstream data notices stay intact. The candidate and checksums are generated
+locally. Broader platforms remain explicitly untested.
+
+The remaining gate is approval to create `TheBlindBarber/hunspell-el-en` as a
+public repository and publish release `v1.0.2` with `GreekEnglish.oxt`,
+`SHA256SUMS` and the reviewed release notes. Publication requires a separate
+explicit user instruction.
 
 The proposed release attachment is the OXT (with corresponding source already
 embedded), plus SHA256SUMS and release notes. The code repository can omit raw

@@ -19,13 +19,14 @@
 - Installation, troubleshooting, limitations and release-preparation documents.
 - LGPL-2.1-or-later approved for original project scripts, tests and docs;
   licence statements and source-file notices applied.
+- Writer/Calc visual smoke check accepted based on the user's report that the
+  opened samples seemed to work; direct agent UI inspection was not performed.
 
 ## Partial / pending
 
-- LibreOffice visual acceptance: four sample documents launched in the separate
-  manual-test profile; user confirmation of underlines/right-click menus pending.
-- Final release: verify the rebuilt/checksummed candidate and visual checks;
-  explicit approval needed before creating/pushing a repository or release.
+- Publication approval: explicit permission needed to create the public
+  `TheBlindBarber/hunspell-el-en` repository and publish release v1.0.2 with the
+  reviewed OXT, SHA256SUMS and release notes. The local candidate is prepared.
 - Windows/macOS: untested. These are future validation targets, not a basis for
   claiming current compatibility. Broader corpus/suggestion equivalence is also
   outside the validation completed so far.

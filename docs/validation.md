@@ -1,6 +1,6 @@
 <!-- SPDX-License-Identifier: LGPL-2.1-or-later -->
 
-# Validation record and remaining manual checks
+# Validation record
 
 Environment: home PC Chaos; Fedora 44; LibreOffice 26.2.7.3; Hunspell 1.7.6;
 Python 3.14.10. Baseline package versions and hashes are in `baseline.json`.
@@ -49,7 +49,16 @@ System dictionaries remain installed, so coexistence was exercised in this
 environment. Complete equivalence, broad corpora and all other extension
 combinations have not been tested.
 
-## Manual visual acceptance — pending
+## Manual visual acceptance — user-reported pass
+
+On 2026-12-03 the user reported that the opened Writer and Calc samples
+"seemed to work ok". This is recorded as acceptance of the visual smoke check
+in the separate 1.0.2 profile. The agent did not inspect the UI directly, and
+the report is not an item-by-item certification of every context-menu action.
+Detailed suggestions, language persistence, restart, upgrade and removal are
+covered separately by the automated service/document checks above.
+
+### Procedure for repeating the visual check
 
 Use the isolated manual profile prepared under `candidate/manual-profile`.
 Do not install into the working profile just to perform this check. Launch
