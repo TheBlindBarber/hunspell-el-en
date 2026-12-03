@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: LGPL-2.1-or-later -->
+
 # Local release preparation
 
 Nothing has been pushed, uploaded or published. The proposed public project
@@ -13,18 +15,16 @@ existing repository at that name on 2026-12-03; creating it still needs approval
 - Reproducible build/package scripts, regression and optional UNO checks.
 - Source provenance, licensing evidence, changelog, installation and limitations.
 - Preserved prototype and local commits, with dictionary data excluded from Git.
+- LGPL-2.1-or-later selected for original code/docs, with source-file notices.
 
 ## Decisions/checks required before publication
 
 1. Finish visual Writer/Calc acceptance in the isolated profile. Broader
    platforms can remain explicitly untested; do not claim their compatibility.
-2. Approve a licence for project-authored scripts/docs. Proposed:
-   LGPL-2.1-or-later, matching the dictionary's common distribution route.
-   Replace the pending paragraph in LICENSE and add source-file licence notices
-   after approval. Upstream data notices stay intact.
-3. Rebuild the final candidate after that licence decision, rerun regression
-   and integration checks as appropriate, and record its SHA-256 checksum.
-4. Approve the exact repository owner/name/visibility and release artifacts.
+2. Verify the rebuilt candidate, its recorded SHA-256 checksum, and the final
+   release notes. The original code/docs licence was approved on 2026-12-03;
+   upstream data notices stay intact.
+3. Approve the exact repository owner/name/visibility and release artifacts.
    Publication requires a separate explicit user instruction.
 
 The proposed release attachment is the OXT (with corresponding source already

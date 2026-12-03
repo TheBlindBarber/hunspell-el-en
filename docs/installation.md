@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: LGPL-2.1-or-later -->
+
 # Install and use the bilingual dictionary
 
 ## Status and requirements

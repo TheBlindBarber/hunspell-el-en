@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LGPL-2.1-or-later
 from pathlib import Path
 from io import BytesIO
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED

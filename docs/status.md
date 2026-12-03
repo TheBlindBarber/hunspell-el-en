@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: LGPL-2.1-or-later -->
+
 # Current task status — 2026-12-03
 
 ## Completed
@@ -15,14 +17,14 @@
 - Isolated extension upgrade and removal/restoration, with system dictionaries
   left installed throughout.
 - Installation, troubleshooting, limitations and release-preparation documents.
+- LGPL-2.1-or-later approved for original project scripts, tests and docs;
+  licence statements and source-file notices applied.
 
 ## Partial / pending
 
 - LibreOffice visual acceptance: four sample documents launched in the separate
   manual-test profile; user confirmation of underlines/right-click menus pending.
-- Original project scripts/docs licence: LGPL-2.1-or-later proposed; owner
-  approval pending. Data-source grants and full texts are already recorded.
-- Final release: rebuild/checksum after the licence decision and visual checks;
+- Final release: verify the rebuilt/checksummed candidate and visual checks;
   explicit approval needed before creating/pushing a repository or release.
 - Windows/macOS: untested. These are future validation targets, not a basis for
   claiming current compatibility. Broader corpus/suggestion equivalence is also

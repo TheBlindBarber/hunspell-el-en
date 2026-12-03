@@ -1,4 +1,5 @@
-Dictionary data: LGPL-2.1-or-later
+Greek-English Bilingual Hunspell Dictionary
+SPDX-License-Identifier: LGPL-2.1-or-later
 
 The merged el_en.aff and el_en.dic are based on upstream dictionaries that
 permit a common LGPL 2.1 distribution route. You may redistribute and/or modify
@@ -11,8 +12,11 @@ Original inputs retain the grants and attribution in their AFF comments and
 the notices/ directory, including the Greek alternative licence grants. See
 NOTICE and docs/licensing.md. This statement does not narrow those grants.
 
-Original project scripts and documentation: public-release licence choice
-awaits the project owner's approval. They are included locally for inspection
-and reproducibility; no public release is authorised by this file. Upstream
-licences do not automatically license unrelated new code. The proposed public
-release would use LGPL-2.1-or-later for those files too, subject to approval.
+The original project scripts, tests and documentation are also licensed under
+the GNU Lesser General Public License, version 2.1 or (at your option) any later
+version, as approved by the project owner on 2026-12-03. They are provided
+without any warranty, including the implied warranties of merchantability or
+fitness for a particular purpose. See the same full licence texts above.
+
+This licence grants recipients rights to use, modify and redistribute the
+covered files; it does not itself authorise the agent to publish this project.

@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: LGPL-2.1-or-later -->
+
 # Licensing and source provenance
 
 Reviewed on 2026-12-03 against the installed Fedora packages and their exact
@@ -82,15 +84,15 @@ the individual British dictionary's licence.
 - Record the derivation: UTF-8 conversion; exact-entry deduplication; merged
   TRY/WORDCHARS/REP/MAP; English affixes retained; unused Greek affixes omitted.
 - Keep project-authored code and documentation distinct from upstream data.
-  A final licence choice for original project code/docs is included in the
-  publication approval; do not imply an upstream data licence grants rights
-  to unrelated new code automatically.
+  The owner approved LGPL-2.1-or-later for original code/docs on 2026-12-03.
+  This separate grant does not imply an upstream data licence automatically
+  grants rights to unrelated new code.
 
 ## Release status
 
 The data licensing investigation has identified a compatible distribution
 route. This does not authorise publication. Before public release, verify the
-final OXT includes all listed material, approve a licence for project-authored
-code/docs, finish the documented LibreOffice checks, and obtain the user's
+final OXT includes all listed material, finish the documented LibreOffice
+checks, and obtain the user's
 explicit publication approval. Windows/macOS compatibility must not be claimed
 without testing.

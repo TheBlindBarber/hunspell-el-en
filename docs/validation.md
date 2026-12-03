@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: LGPL-2.1-or-later -->
+
 # Validation record and remaining manual checks
 
 Environment: home PC Chaos; Fedora 44; LibreOffice 26.2.7.3; Hunspell 1.7.6;

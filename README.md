@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: LGPL-2.1-or-later -->
+
 # Greek–English bilingual Hunspell dictionary
 
 Two languages. One dictionary.
@@ -12,6 +14,22 @@ Python 3 and Hunspell are required; there are no Python package dependencies.
 The existing UTF-8 `el_GR.aff`, `el_GR.dic`, `en_GB.aff` and `en_GB.dic` files
 must be alongside the scripts. These local inputs are excluded from Git.
 Source download and encoding conversion are not automated yet.
+
+For a complete buildable source tree, extract the candidate/release OXT:
+
+```bash
+python3 -m zipfile -e GreekEnglish.oxt greek-english-source
+cd greek-english-source/sources
+python3 -m unittest discover -s tests -v
+python3 build.py
+python3 package.py
+```
+
+The embedded `sources/` tree includes the exact UTF-8 dictionary inputs as
+well as the scripts, tests, notices and licences. To build a Git checkout,
+copy its four `el_GR.aff`, `el_GR.dic`, `en_GB.aff` and `en_GB.dic` files into
+the checkout root first. Verify the OXT checksum before extracting it. Linux
+developers also need Hunspell installed to run the spelling regression tests.
 
 For user installation and troubleshooting, see
 [installation.md](docs/installation.md). The [licensing review](docs/licensing.md)
@@ -93,6 +111,7 @@ unverified. See the validation record for the precise scope.
 The exact Fedora sources and a common LGPL distribution route are documented
 in [docs/licensing.md](docs/licensing.md). Original notices, full licence texts
 and corresponding source are included in the candidate OXT. Public release
-still requires the owner's licence choice for original code/docs, completion
-of the stated validation checks, and explicit publication approval. Nothing
+still requires completion of the stated validation checks and explicit
+publication approval. Original project scripts, tests and documentation are
+also licensed under LGPL-2.1-or-later; see LICENSE. Nothing
 is pushed or published by the build scripts.

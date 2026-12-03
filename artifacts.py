@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LGPL-2.1-or-later
 """Stage complete artifacts before replacing existing output files."""
 
 from pathlib import Path

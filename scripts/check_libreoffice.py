@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LGPL-2.1-or-later
 """Check real LibreOffice services/documents using disposable user profiles."""
 
 from contextlib import contextmanager

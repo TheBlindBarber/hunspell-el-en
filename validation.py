@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LGPL-2.1-or-later
 """Validate the source subset this bilingual merger can preserve."""
 
 import string

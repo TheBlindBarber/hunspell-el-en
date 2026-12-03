@@ -25,4 +25,6 @@ provided, including for spelling accuracy or suitability for any purpose.
 The OXT includes editable source dictionaries and build scripts under sources/.
 Its dictionary licence sidecar applies to dictionaries/el_en.dic without
 inserting non-dictionary text into that file. See docs/licensing.md for the
-source chain and the distinct pending licence choice for original code/docs.
+source chain. Original project scripts, tests and documentation are also
+licensed under LGPL-2.1-or-later; upstream attribution and alternative grants
+remain intact.
