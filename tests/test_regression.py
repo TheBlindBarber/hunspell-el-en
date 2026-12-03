@@ -79,8 +79,21 @@ class RegressionTests(unittest.TestCase):
             })
             for name in ('description.xml', 'META-INF/manifest.xml', 'dictionaries.xcu'):
                 ET.fromstring(archive.read(name))
+            description = ET.fromstring(archive.read('description.xml'))
+            desc_ns = {'d': 'http://openoffice.org/extensions/description/2006'}
+            self.assertEqual(description.find('d:identifier', desc_ns).get('value'),
+                             'org.hunspell.bilingual.el-en')
+            self.assertEqual(description.find('d:version', desc_ns).get('value'), '1.0.1')
+            manifest = ET.fromstring(archive.read('META-INF/manifest.xml'))
+            manifest_ns = 'http://openoffice.org/2001/manifest'
+            self.assertEqual(list(manifest)[0].attrib, {
+                '{'+manifest_ns+'}media-type': 'application/vnd.sun.star.configuration-data',
+                '{'+manifest_ns+'}full-path': 'dictionaries.xcu',
+            })
             config = ET.fromstring(archive.read('dictionaries.xcu'))
             ns = {'oor': 'http://openoffice.org/2001/registry'}
+            self.assertEqual(config.findall('.//node')[-1].get('{'+ns['oor']+'}name'),
+                             'HunSpellDic_el_en')
             props = {node.attrib['{'+ns['oor']+'}name']: node.find('value').text
                      for node in config.findall('.//prop')}
             self.assertEqual(props['Locales'], 'el el-GR en-GB')

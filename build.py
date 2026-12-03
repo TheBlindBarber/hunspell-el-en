@@ -2,36 +2,32 @@
 #!/usr/bin/env python3
 
 from pathlib import Path
+from artifacts import publish
+from validation import aff_lines, validate_aff, validate_dic
 
 BASE = Path(__file__).resolve().parent
 OUTPUT = BASE / "output"
-OUTPUT.mkdir(exist_ok=True)
 
 
 def read_aff(language):
-    lines = (BASE / f"{language}.aff").read_text(
+    text = (BASE / f"{language}.aff").read_text(
         encoding="utf-8"
-    ).splitlines()
-
-    return [
-        line.strip()
-        for line in lines
-        if line.strip()
-        and not line.lstrip().startswith("#")
-    ]
+    )
+    lines = aff_lines(text)
+    validate_aff(lines, language)
+    return lines
 
 
-def read_dic(language):
-    lines = (BASE / f"{language}.dic").read_text(
+def read_dic(language, aff):
+    text = (BASE / f"{language}.dic").read_text(
         encoding="utf-8"
-    ).splitlines()
-
-    declared = int(lines[0].strip())
-    entries = [line for line in lines[1:] if line.strip()]
+    )
+    entries = validate_dic(text, validate_aff(aff, language), language,
+                           allow_flags=language != 'el_GR')
 
     print(
         f"{language}: {len(entries):,} entries "
-        f"(declared: {declared:,})"
+        "(count validated)"
     )
 
     return entries
@@ -39,7 +35,7 @@ def read_dic(language):
 
 def get_setting(lines, directive):
     for line in lines:
-        if line.startswith(directive + " "):
+        if line.split(maxsplit=1)[0] == directive:
             return line.split(maxsplit=1)[1]
     return ""
 
@@ -48,7 +44,7 @@ def get_table(lines, directive):
     rows = [
         line.split(maxsplit=1)[1]
         for line in lines
-        if line.startswith(directive + " ")
+        if line.split(maxsplit=1)[0] == directive
     ]
 
     if not rows:
@@ -74,24 +70,13 @@ def unique(items):
 gr_aff = read_aff("el_GR")
 en_aff = read_aff("en_GB")
 
-gr_dic = read_dic("el_GR")
-en_dic = read_dic("en_GB")
-
-# Ensure Greek entries do not reference affix flags
-if any("/" in entry for entry in gr_dic):
-    raise ValueError(
-        "Greek dictionary contains flagged entries. "
-        "The simplified merger cannot proceed."
-    )
+gr_dic = read_dic("el_GR", gr_aff)
+en_dic = read_dic("en_GB", en_aff)
 
 # Merge dictionary entries
 entries = unique(gr_dic + en_dic)
 
 dic_path = OUTPUT / "el_en.dic"
-
-with dic_path.open("w", encoding="utf-8") as f:
-    f.write(f"{len(entries)}\n")
-    f.write("\n".join(entries) + "\n")
 
 # Merge suggestion characters
 try_chars = "".join(unique(
@@ -119,7 +104,7 @@ maps = unique(
 # Preserve English morphological rules
 affix_rules = [
     line for line in en_aff
-    if line.startswith(("PFX ", "SFX "))
+    if line.split(maxsplit=1)[0] in ('PFX', 'SFX')
 ]
 
 # Generate bilingual affix file
@@ -145,10 +130,10 @@ aff.extend(["", "# English morphological rules"])
 aff.extend(affix_rules)
 
 aff_path = OUTPUT / "el_en.aff"
-aff_path.write_text(
-    "\n".join(aff) + "\n",
-    encoding="utf-8"
-)
+publish(OUTPUT, {
+    'el_en.aff': ("\n".join(aff) + "\n").encode('utf-8'),
+    'el_en.dic': (f"{len(entries)}\n" + "\n".join(entries) + "\n").encode('utf-8'),
+})
 
 print()
 print("Build completed.")

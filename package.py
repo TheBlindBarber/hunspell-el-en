@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 from pathlib import Path
-from zipfile import ZipFile, ZIP_DEFLATED
+from io import BytesIO
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+from artifacts import publish
+from validation import aff_lines, validate_aff, validate_dic
 
 BASE = Path(__file__).resolve().parent
 OUTPUT = BASE / 'output'
@@ -53,12 +56,27 @@ for filename in ('el_en.aff', 'el_en.dic'):
     if not (OUTPUT / filename).is_file():
         raise FileNotFoundError(OUTPUT / filename)
 
-with ZipFile(PACKAGE, 'w', ZIP_DEFLATED) as z:
-    z.writestr('description.xml', DESCRIPTION)
-    z.writestr('META-INF/manifest.xml', MANIFEST)
-    z.writestr('dictionaries.xcu', CONFIG)
-    for filename in ('el_en.aff', 'el_en.dic'):
-        z.write(OUTPUT / filename, f'dictionaries/{filename}')
+aff = (OUTPUT / 'el_en.aff').read_bytes()
+dic = (OUTPUT / 'el_en.dic').read_bytes()
+flags = validate_aff(aff_lines(aff.decode('utf-8')), 'el_en')
+validate_dic(dic.decode('utf-8'), flags, 'el_en')
+
+payload = {
+    'description.xml': DESCRIPTION.encode('utf-8'),
+    'META-INF/manifest.xml': MANIFEST.encode('utf-8'),
+    'dictionaries.xcu': CONFIG.encode('utf-8'),
+    'dictionaries/el_en.aff': aff,
+    'dictionaries/el_en.dic': dic,
+}
+buffer = BytesIO()
+with ZipFile(buffer, 'w', ZIP_DEFLATED) as z:
+    for name, data in payload.items():
+        info = ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+        info.create_system = 3
+        info.external_attr = 0o100644 << 16
+        info.compress_type = ZIP_DEFLATED
+        z.writestr(info, data)
+publish(OUTPUT, {PACKAGE.name: buffer.getvalue()})
 
 print(f'Extension created: {PACKAGE}')
 print(f'Package size: {PACKAGE.stat().st_size / 1024**2:.2f} MB')
