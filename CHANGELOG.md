@@ -2,7 +2,7 @@
 
 # Changelog
 
-## 1.0.2 — 2026-12-03 (local candidate; not published)
+## 1.0.2 — 2026-12-03
 
 - Preserve original AFF comments and ship original source READMEs and licences.
 - Identify the bilingual derivation and provide a licence sidecar for the DIC.

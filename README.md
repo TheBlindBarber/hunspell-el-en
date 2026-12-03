@@ -4,15 +4,16 @@
 
 Two languages. One dictionary.
 
-This local prototype combines Greek and British English spelling and correction
+This native dictionary combines Greek and British English spelling and correction
 suggestions in one Hunspell dictionary for LibreOffice. It does not provide
 grammar checking, automatic language identification or bilingual hyphenation.
 
 The code repository is public at
 [TheBlindBarber/hunspell-el-en](https://github.com/TheBlindBarber/hunspell-el-en).
-Version 1.0.2 is a local release candidate; no downloadable GitHub release has
-been published yet. OXT instructions below apply once you have the candidate
-or a published release file.
+Download [GreekEnglish.oxt v1.0.2](https://github.com/TheBlindBarber/hunspell-el-en/releases/download/v1.0.2/GreekEnglish.oxt)
+and [SHA256SUMS](https://github.com/TheBlindBarber/hunspell-el-en/releases/download/v1.0.2/SHA256SUMS).
+Install the OXT for your user through LibreOffice's Tools → Extensions → Add,
+then restart LibreOffice. See the installation guide below for language settings.
 
 ## Build and test
 
@@ -118,8 +119,7 @@ for the precise scope.
 
 The exact Fedora sources and a common LGPL distribution route are documented
 in [docs/licensing.md](docs/licensing.md). Original notices, full licence texts
-and corresponding source are included in the candidate OXT. Public release
-still requires completion of the stated validation checks and explicit
-publication approval. Original project scripts, tests and documentation are
+and corresponding source are included in the released OXT. Original project
+scripts, tests and documentation are
 also licensed under LGPL-2.1-or-later; see LICENSE. Nothing
 is pushed or published by the build scripts.

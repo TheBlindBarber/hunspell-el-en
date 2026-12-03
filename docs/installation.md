@@ -4,8 +4,9 @@
 
 ## Status and requirements
 
-Version 1.0.2 is a local release candidate, not a published release. Automated
-integration checks used Fedora 44 and LibreOffice 26.2.7.3. Windows and macOS
+Version 1.0.2 is available from the
+[GitHub release](https://github.com/TheBlindBarber/hunspell-el-en/releases/tag/v1.0.2).
+Automated integration checks used Fedora 44 and LibreOffice 26.2.7.3. Windows and macOS
 are targets, not verified platforms. The extension contains dictionary/config
 data and editable source; it installs no native executable.
 

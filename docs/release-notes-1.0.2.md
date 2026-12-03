@@ -2,8 +2,8 @@
 
 # Greek–English Bilingual Dictionary 1.0.2
 
-Local release candidate; not published. Writer/Calc visual smoke check accepted
-based on the user's report.
+Released 2026-12-03. Writer/Calc visual smoke check accepted based on the user's
+report.
 
 Two languages. One dictionary. This native Hunspell dictionary checks Greek
 and British English together, including correction suggestions, while the
@@ -40,7 +40,8 @@ equivalence to the original dictionaries or all other installed extensions.
 Use Tools → Extensions → Add to install `GreekEnglish.oxt` for your user,
 then exit all LibreOffice windows and restart. Set the text/cell language to
 Greek (Greece) or English (UK). No administrator privileges are needed.
-See installation.md for examples and troubleshooting.
+See the [installation guide](https://github.com/TheBlindBarber/hunspell-el-en/blob/v1.0.2/docs/installation.md)
+for examples and troubleshooting.
 
 To remove, use Extensions → Remove and restart. To return to 1.0.1, remove
 the candidate, install the preserved prototype OXT, and restart. Original system

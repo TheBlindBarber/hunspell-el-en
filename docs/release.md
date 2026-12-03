@@ -1,12 +1,13 @@
 <!-- SPDX-License-Identifier: LGPL-2.1-or-later -->
 
-# Local release preparation
+# Release publication
 
 The user approved creation and code publication for the public repository
 [TheBlindBarber/hunspell-el-en](https://github.com/TheBlindBarber/hunspell-el-en)
 on 2026-12-03. The project title is **Greek–English Bilingual Dictionary for
 LibreOffice** and the tagline is **Two languages. One dictionary.** The default
-branch is `main`. No GitHub release or OXT attachment has been published.
+branch is `main`. The user subsequently authorised publication of release
+`v1.0.2` with its OXT, checksums and release notes.
 
 ## Prepared material
 
@@ -23,12 +24,13 @@ on 2026-12-03. The original code/docs licence was approved on the same date;
 upstream data notices stay intact. The candidate and checksums are generated
 locally. Broader platforms remain explicitly untested.
 
-The remaining gate is approval to publish release `v1.0.2` with
-`GreekEnglish.oxt`, `SHA256SUMS` and the reviewed release notes. This requires
-a separate explicit user instruction; repository approval alone does not
-publish these artifacts.
+Release `v1.0.2` is published at
+https://github.com/TheBlindBarber/hunspell-el-en/releases/tag/v1.0.2 with
+`GreekEnglish.oxt`, `SHA256SUMS` and `RELEASE_NOTES.md`. Publication was
+authorised separately from repository creation. For future releases, obtain
+the user's approval before pushing a new release or replacing assets.
 
-The proposed release attachment is the OXT (with corresponding source already
+The release attachment is the OXT (with corresponding source already
 embedded), plus SHA256SUMS and release notes. The code repository can omit raw
 dictionary data; explain extraction/preparation of the exact source inputs in
 its build instructions. A GitHub Actions workflow is not prepared yet: a clean

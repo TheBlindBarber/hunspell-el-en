@@ -23,15 +23,15 @@
   opened samples seemed to work; direct agent UI inspection was not performed.
 - Public `TheBlindBarber/hunspell-el-en` code repository created with the user's
   approval; prepared scripts, tests and documentation are published on `main`.
+- Release v1.0.2 published with the OXT, SHA256SUMS and release notes following
+  the user's publication instruction. The OXT contains its corresponding source.
 
 ## Partial / pending
 
-- Release publication approval: explicit permission needed to publish v1.0.2
-  with the reviewed OXT, SHA256SUMS and release notes. Repository creation and
-  code publication were approved separately. The local candidate is prepared.
 - Windows/macOS: untested. These are future validation targets, not a basis for
   claiming current compatibility. Broader corpus/suggestion equivalence is also
   outside the validation completed so far.
 
 The working installed extension and original output files remain untouched.
-The current OXT candidate is local under `candidate/` and is not published.
+Local release files are retained under `candidate/release/`; the public release
+is at https://github.com/TheBlindBarber/hunspell-el-en/releases/tag/v1.0.2.
